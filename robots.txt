@@ -8,7 +8,6 @@ Sitemap: https://kunio13.github.io/alter-ego/sitemap.xml
 Disallow: /js/
 Disallow: /fonts/
 Disallow: /css/
-Disallow: /js/
 
 # Для Googlebot (необязательно)
 User-agent: Googlebot
