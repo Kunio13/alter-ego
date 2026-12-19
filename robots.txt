@@ -3,12 +3,3 @@ Allow: /
 
 # Карта сайта
 Sitemap: https://kunio13.github.io/alter-ego/sitemap.xml
-
-# Запрещаем индексировать служебные папки (если есть)
-Disallow: /js/
-Disallow: /fonts/
-Disallow: /css/
-
-# Для Googlebot (необязательно)
-User-agent: Googlebot
-Allow: /
